@@ -1,31 +1,26 @@
 # Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: zakariajaiathe # Your GitHub organization or username, where this repository lives
+repo: chargerbench-status # The name of this repository
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: ChargerBench
+    url: https://chargerbench.com
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
+  # Served from GitHub Pages at https://zakariajaiathe.github.io/chargerbench-status
+  baseUrl: /chargerbench-status
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  name: ChargerBench Status
+  introTitle: "**ChargerBench** — live uptime and status"
+  introMessage: Real-time uptime monitoring for [chargerbench.com](https://chargerbench.com), powered entirely by GitHub Actions, Issues, and Pages.
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: ChargerBench
+      href: https://chargerbench.com
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+# Assign downtime issues to Zak so GitHub notifies/emails him when the site goes down
+assignees:
+  - zakariajaiathe
+
+# See https://upptime.js.org/docs/configuration for more options (Slack/Telegram/email, etc.)
